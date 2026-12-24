@@ -113,7 +113,7 @@ def main():
         sys.exit("没有找到目录页：这本书的目录格式可能不被支持，请查看 toc.json 和 OCR 结果后用 --overrides 处理")
 
     print("\n== 3/4 写入书签、目录跳转、文字层 ==", flush=True)
-    if run("write_pdf.py", src, tocfile, ocdir, out, *("--skip-text", a.skip_text) if a.skip_text else []) != 0:
+    if run("write_pdf.py", src, tocfile, ocdir, out, *(["--skip-text", a.skip_text] if a.skip_text else [])) != 0:
         sys.exit("写入成品失败，请查看上面的错误信息")
 
     print("\n== 4/4 质量检测 ==", flush=True)
