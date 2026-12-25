@@ -71,7 +71,7 @@ python scan2book.py 新版.pdf --work 我的书.work
 
 ## 给 AI 办公工具用
 
-`skill/scanned-book-pdf/` 是一个 Agent Skill（流程说明加脚本）。支持 Agent Skills 的工具可以直接加载：把整个文件夹放进工具的技能目录（例如 `.user_skills/` 或 `.claude/skills/`），然后对它说“给这本扫描版 PDF 加书签和文字层”。AI 会按说明分步执行，并在需要你补拍页面时告诉你页码。
+`skill/scanned-book-pdf/` 是一个 Agent Skill（流程说明加脚本）。支持 Agent Skills 的工具可以直接加载：把整个 `scanned-book-pdf` 文件夹放进工具的技能目录（例如 `.user_skills/` 或 `.claude/skills/`），**文件夹名保持 `scanned-book-pdf` 不变**（与 SKILL.md 里的 `name` 一致），然后对它说“给这本扫描版 PDF 加书签和文字层”。AI 会按说明分步执行，并在需要你补拍页面时告诉你页码。
 
 ## 工作原理
 
@@ -96,7 +96,8 @@ python scan2book.py 新版.pdf --work 我的书.work
 
 ## 许可
 
-MIT，可以自由使用、修改和分发。
+- 代码：MIT，可以自由使用、修改和分发。
+- 文档（README、SKILL.md、docs/）：CC BY 4.0，转载请注明出处。
 
 依赖库有自己的许可条款：PyMuPDF 为 AGPL-3.0，个人使用不受影响，集成进商业产品前请阅读其条款；RapidOCR 为 Apache-2.0。
 
